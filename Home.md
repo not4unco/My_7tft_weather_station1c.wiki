@@ -48,4 +48,6 @@ Still in the air is the Moonphase Pictures switching as per the coding of the cu
 
 Possible layout redesign with the addition of esp8266 to get current weather data from OpenWeather Maps and actual weather data from your sensors , addition of SunRise/SunSet times based on GPS location.
 
+Zambretti Source code was taken from [G6EJD's ESP32 Weather Forecaster](https://github.com/G6EJD/ESP32_Weather_Forecaster_TN061) and tweaked to work with saving data to an SD card.
+
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/164087731@N07/47179511951/in/dateposted-public/" title="Version.1.0d"><img src="https://farm8.staticflickr.com/7924/47179511951_6e93ec107d_c.jpg" width="800" height="450" alt="Version.1.0d"></a>
