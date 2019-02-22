@@ -20,3 +20,16 @@ Changed - Layout of bottom information screen to include more weather informatio
 Still in the air is the Moonphase Pictures switching as per the coding of the current phase.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/164087731@N07/32164694337/in/album-72157678697572758/" title="V1.0c Weather Station/Forecaster"><img src="https://farm8.staticflickr.com/7906/32164694337_f5d84ef878_c.jpg" width="800" height="450" alt="V1.0c Weather Station/Forecaster"></a>
+
+
+Version 1.0d
+
+Removed Bar graph
+
+Added Zambretti Forecast calculations for predictions
+
+Still in the air is the Moonphase Pictures switching as per the coding of the current phase.
+
+Possible layout redesign 
+
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/164087731@N07/47179511951/in/dateposted-public/" title="Version.1.0d"><img src="https://farm8.staticflickr.com/7924/47179511951_6e93ec107d_c.jpg" width="800" height="450" alt="Version.1.0d"></a>
