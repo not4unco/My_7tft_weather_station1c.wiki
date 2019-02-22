@@ -1,6 +1,22 @@
-Welcome to the My_7tft_weather_station1c wiki!
+Welcome to the 7" TFT Forecasting Weather Station wiki!
 
 Within this build I've taken coding from various other projects online and incorporating it into my own. At present time during this publication all sensor data had been running for three days without a hickup. Currently weather forecast coding taken from G6EJD/ESP32-Weather-Forecaster repository has been running for 4hrs with out a lockup. Once everything has run for a few days i'm going to try and get the moon phase coding to properly show the moon picture that goes with the calculated phase.
+
+Required Parts:
+
+Arduino Mega 2560
+
+Sainsmart 7" TFT display with adapter
+
+DS1332 RTC
+
+BME280
+
+DHT22
+
+Logic Level converter
+
+
 
 Version 1.0a
 
@@ -30,6 +46,6 @@ Added Zambretti Forecast calculations for predictions
 
 Still in the air is the Moonphase Pictures switching as per the coding of the current phase.
 
-Possible layout redesign 
+Possible layout redesign with the addition of esp8266 to get current weather data from OpenWeather Maps and actual weather data from your sensors , addition of SunRise/SunSet times based on GPS location.
 
 <a data-flickr-embed="true"  href="https://www.flickr.com/photos/164087731@N07/47179511951/in/dateposted-public/" title="Version.1.0d"><img src="https://farm8.staticflickr.com/7924/47179511951_6e93ec107d_c.jpg" width="800" height="450" alt="Version.1.0d"></a>
